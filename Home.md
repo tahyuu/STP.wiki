@@ -11,4 +11,9 @@ need remove the python-gssapi
 ```
 rpm -qa | grep gssapi
 yum remove python-gssapi-1.2.0-3.el7.x86_64
+
+pip install paramiko
+pip install pyserial
 ```
+
+
